@@ -29,7 +29,7 @@ library
       Day1
       Day2
       Day5
-      Opcode
+      Day7
   other-modules:
       Paths_haskell
   autogen-modules:
