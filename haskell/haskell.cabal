@@ -30,6 +30,7 @@ library
       Day2
       Day5
       Day7
+      Intcode.Instruction
       Intcode.IO
       Intcode.Opcode
   other-modules:
