@@ -30,6 +30,7 @@ library
       Day2
       Day5
       Day7
+      Intcode.Opcode
   other-modules:
       Paths_haskell
   autogen-modules:

@@ -1,4 +1,4 @@
-module Opcode (
+module Intcode.Opcode (
     parseOpcodeValue,
     instructionCode,
     Opcode,

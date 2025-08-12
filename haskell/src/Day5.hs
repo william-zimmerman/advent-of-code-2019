@@ -11,7 +11,7 @@ import Data.List (uncons)
 import Data.List.Split (splitOn)
 import qualified Data.Map as M
 import Debug.Trace
-import qualified Opcode as O (
+import qualified Intcode.Opcode as O (
     Opcode,
     ParameterMode (Immediate, Position),
     defaultMode,
