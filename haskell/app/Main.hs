@@ -1,6 +1,6 @@
 module Main (main) where
 
-import Day5 (runDay5)
+import Day7 (runDay7)
 
 main :: IO ()
-main = runDay5
+main = runDay7
