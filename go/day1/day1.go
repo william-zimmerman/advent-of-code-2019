@@ -28,10 +28,11 @@ func main() {
 		return
 	}
 
-	fuelRequirements := lo.Map(ints, calculateFuelRequirement)
+	individualFuelRequirements := lo.Map(ints, recursivelyCalculateFuelRequirement)
 
-	answer := lo.Reduce(fuelRequirements, summingAccumulator, 0)
-	fmt.Print(answer)
+	totalFuelRequirements := lo.Reduce(individualFuelRequirements, summingAccumulator, 0)
+
+	fmt.Print(totalFuelRequirements)
 }
 
 func lines(input string) []string {
@@ -62,6 +63,15 @@ func stringListToIntList(strings []string) ([]int, error) {
 
 func calculateFuelRequirement(mass int, _ int) int {
 	return (mass / 3) - 2
+}
+
+func recursivelyCalculateFuelRequirement(mass int, _ int) int {
+	fuelRequirement := calculateFuelRequirement(mass, 0)
+	if fuelRequirement > 0 {
+		return fuelRequirement + recursivelyCalculateFuelRequirement(fuelRequirement, 0)
+	} else {
+		return 0
+	}
 }
 
 func summingAccumulator(runningSum int, value int, _ int) int {
